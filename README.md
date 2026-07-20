@@ -10,7 +10,7 @@ AVX512-IFMA (`vpmadd52luq` / `vpmadd52huq`) を用いた整数積和演算の実
 
 52ビット基数(radix-2^52)表現への変換を含む、多倍長整数演算向けの実験コードです。
 
-解説記事: (記事URLをここに追加予定)
+解説記事: https://zenn.dev/radix52/articles/10fc1c5be1c744
 
 ### 内容
 
